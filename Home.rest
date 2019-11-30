@@ -1,4 +1,0 @@
-Welcome to the tao625_blog wiki!
----------------------------------
-.. Note::
-   安装前请确保Python>=3.6。
